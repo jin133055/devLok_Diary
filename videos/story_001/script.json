@@ -1,0 +1,24 @@
+{
+  "title": "गणेश जी और परिक्रमा की कथा",
+  "voice": "hi-IN-MadhurNeural",
+  "voice_rate": "-5%",
+  "style_prompt": "Indian mythological illustration, warm golden palette, painterly, soft divine glow, detailed, cinematic, no text",
+  "music": "calm",
+  "scenes": [
+    {
+      "narration": "बहुत समय पहले की बात है। कैलाश पर्वत पर भगवान शिव और माता पार्वती के पास एक सुंदर फल था। उनके दोनों पुत्र, गणेश और कार्तिकेय, उसे पाना चाहते थे।",
+      "image_prompt": "Mount Kailash with Lord Shiva and Goddess Parvati seated peacefully, two young sons Ganesha and Kartikeya standing before them, a glowing fruit in a golden plate",
+      "sfx_cue": "wind"
+    },
+    {
+      "narration": "शिव जी ने कहा, जो पूरी पृथ्वी की परिक्रमा करके सबसे पहले लौटेगा, उसे यह फल मिलेगा। कार्तिकेय तुरंत अपने मोर पर सवार होकर निकल पड़े।",
+      "image_prompt": "Kartikeya riding a magnificent peacock flying over the Earth, rivers and mountains below, golden sunrise",
+      "sfx_cue": ""
+    },
+    {
+      "narration": "गणेश जी ने कुछ सोचा, और अपने माता-पिता की परिक्रमा कर ली। उन्होंने कहा, मेरे लिए तो माता-पिता ही पूरा संसार हैं। शिव जी प्रसन्न हुए, और फल गणेश जी को दे दिया।",
+      "image_prompt": "Young Ganesha with his small mouse walking in a circle around Shiva and Parvati with folded hands, parents smiling lovingly, soft divine light",
+      "sfx_cue": "bell"
+    }
+  ]
+}

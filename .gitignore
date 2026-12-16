@@ -1,0 +1,13 @@
+# Secrets - never commit
+.env
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Generated files (large, can be recreated)
+videos/*/audio/
+videos/*/images/
+videos/*/clips/
+videos/*/output.mp4
